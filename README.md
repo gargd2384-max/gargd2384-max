@@ -1,24 +1,23 @@
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:2563EB&height=220&section=header&text=Divyanshu%20Garg&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Learn%20%E2%80%A2%20Build%20%E2%80%A2%20Contribute&descAlignY=60&descSize=18" alt="Divyanshu Garg — Learn, Build, Contribute" width="100%" />
 
-&lt;img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:164E63,100:2563EB&amp;height=220&amp;section=header&amp;text=Divyanshu%20Garg&amp;fontSize=48&amp;fontColor=FFFFFF&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Learn%20%E2%80%A2%20Build%20%E2%80%A2%20Contribute&amp;descAlignY=60&amp;descSize=18" alt="Divyanshu Garg — Learn, Build, Contribute" width="100%" /&gt;
+### Open-source contributor · Web development & developer tools
 
-### Open-source contributor · Software engineering &amp; AI enthusiast
+![Open Source](https://img.shields.io/badge/Open%20Source-Contributor-238636?style=for-the-badge&logo=github) ![JavaScript](https://img.shields.io/badge/JavaScript-Exploring-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-Exploring-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-![Open Source](https://img.shields.io/badge/Open%20Source-Contributor-238636?style=for-the-badge&amp;logo=github) ![JavaScript](https://img.shields.io/badge/JavaScript-Exploring-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-Exploring-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white)
+</div>
 
-&lt;/div&gt;
+## 👋 Hi, I’m Divyanshu
 
-## ⚡ About me
+I like fixing the little things that get in people’s way, from a stray space in an email address to an event page that makes you hunt for directions. I’m learning JavaScript and TypeScript through open source and exploring how Apache Arrow works in C++.
 
-- Learning through real open-source contributions.
-- Interested in software engineering, AI and problem solving.
-- Focused on clean, maintainable code and meaningful improvements.
+## 🔧 Selected pull requests
 
-## 🔧 Featured contribution
-
-[AlgoQuest PR #518 — Normalize email in authentication forms](https://github.com/AlgoUniversity-Elevate/AlgoQuest/pull/518)
-
-Addresses inconsistent email handling during login and signup by trimming whitespace and normalizing case.
+- **[eventyay · #9014](https://github.com/fossasia/eventyay/pull/9014)** — Give attendees shortcuts to open a venue on a map, get directions, or copy its address.
+- **[Apache Arrow · #56380](https://github.com/apache/arrow/pull/56380)** — Add reusable C++ helpers for handling integer and run-end types.
+- **[AlgoQuest · #518](https://github.com/AlgoUniversity-Elevate/AlgoQuest/pull/518)** — Handle extra spaces and email capitalization consistently across login and signup.
+- **[MOSS · #57](https://github.com/numfocus/MOSS/pull/57)** — Configure Dependabot to check for updates to Python and JavaScript dependencies and GitHub Actions.
 
 ## 🧭 Repositories I'm exploring
 
@@ -30,13 +29,8 @@ Addresses inconsistent email handling during login and signup by trimming whites
 
 ## 📊 GitHub activity
 
+[![Contribution streak](https://streak-stats.demolab.com?user=gargd2384-max&theme=github-dark-blue&hide_border=true)](https://github.com/gargd2384-max)
 
-[![Contribution streak](https://streak-stats.demolab.com?user=gargd2384-max&amp;theme=github-dark-blue&amp;hide_border=true)](https://github.com/gargd2384-max)
-
-[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=gargd2384-max&amp;theme=github-compact&amp;hide_border=true)](https://github.com/gargd2384-max)
+[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=gargd2384-max&theme=github-compact&hide_border=true)](https://github.com/gargd2384-max)
 
 [View my pull requests](https://github.com/pulls?q=is%3Apr+author%3Agargd2384-max)
-
-**Always learning. Always improving. One commit at a time.**
-
-
