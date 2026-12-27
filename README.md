@@ -30,7 +30,6 @@ Addresses inconsistent email handling during login and signup by trimming whites
 
 ## 📊 GitHub activity
 
-&lt;div align="center"&gt;
 
 [![Contribution streak](https://streak-stats.demolab.com?user=gargd2384-max&amp;theme=github-dark-blue&amp;hide_border=true)](https://github.com/gargd2384-max)
 
@@ -40,4 +39,4 @@ Addresses inconsistent email handling during login and signup by trimming whites
 
 **Always learning. Always improving. One commit at a time.**
 
-&lt;/div&gt;
+
