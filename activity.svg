@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="156" viewBox="0 0 1000 156" role="img" aria-label="GitHub activity — animated loading sequence">
+<defs>
+ <linearGradient id="neon"><stop stop-color="#22efff"/><stop offset=".55" stop-color="#638aff"/><stop offset="1" stop-color="#dd85ff"/></linearGradient>
+ <linearGradient id="bar" href="#neon" gradientUnits="userSpaceOnUse" x1="42" x2="765"/>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#16304b" fill="none"/></pattern>
+ <clipPath id="meter"><rect class="fill" x="42" y="105" width="723" height="16"/></clipPath>
+</defs>
+<style>
+text{font-family:monospace;fill:#dcefff}
+.fill{animation:boot 5s ease-in-out infinite}
+.ring{transform-origin:891px 78px;animation:spin 9s linear infinite}
+.pulse{animation:pulse 2s ease-in-out infinite alternate}
+@keyframes boot{0%{width:5px}35%{width:291px}49%{width:346px}85%,94%{width:723px}100%{width:5px}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{to{opacity:.35}}
+@media(prefers-reduced-motion:reduce){.fill,.ring,.pulse{animation:none}}
+</style>
+<rect width="1000" height="156" rx="14" fill="#080f20"/>
+<rect width="1000" height="156" rx="14" fill="url(#grid)"/>
+<path d="M2 44V15Q2 2 15 2H118M882 154H985Q998 154 998 141V112" stroke="url(#neon)" stroke-width="4" fill="none"/>
+<text x="42" y="40" letter-spacing="4" style="fill:#52efff" font-size="16">DG / 01  +  GITHUB</text>
+<text x="40" y="83" font-size="40" font-weight="bold" letter-spacing="2">ACTIVITY MONITOR</text>
+<text class="pulse" x="765" y="82" text-anchor="end" style="fill:#bdaaff" font-size="18" letter-spacing="2">LOADING...</text>
+<path d="M42 113H765" stroke="#243858" stroke-width="16" stroke-dasharray="15 5"/>
+<path d="M42 113H765" stroke="url(#bar)" stroke-width="16" stroke-dasharray="15 5" clip-path="url(#meter)"/>
+<g fill="none" stroke-width="3"><circle cx="891" cy="78" r="58" stroke="#3f7096" stroke-dasharray="2 8"/><circle class="ring" cx="891" cy="78" r="48" stroke="url(#neon)" stroke-width="6" stroke-dasharray="97 12 26 16"/><circle cx="891" cy="78" r="37" stroke="#184860"/><path d="M880 68l-11 10 11 10m22-20 11 10-11 10m-6-25-10 30" stroke="#50ebff"/></g>
+</svg>
