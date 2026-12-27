@@ -1,4 +1,4 @@
-&lt;div align="center"&gt;
+
 
 &lt;img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:164E63,100:2563EB&amp;height=220&amp;section=header&amp;text=Divyanshu%20Garg&amp;fontSize=48&amp;fontColor=FFFFFF&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Learn%20%E2%80%A2%20Build%20%E2%80%A2%20Contribute&amp;descAlignY=60&amp;descSize=18" alt="Divyanshu Garg — Learn, Build, Contribute" width="100%" /&gt;
 
