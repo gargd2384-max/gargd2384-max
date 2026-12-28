@@ -33,7 +33,7 @@ I’m learning **JavaScript and TypeScript** by contributing to web apps. When I
 
 <div align="center">
 
-<img width="620" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=gargd2384-max&theme=github-dark-blue&hide_border=true" />
+<a href="https://github.com/gargd2384-max/gargd2384-max/actions/workflows/profile-streak.yml"><img width="100%" alt="Today’s GitHub contributions, current streak, best streak and total contributions" src="./streak.svg" /></a>
 
 </div>
 
