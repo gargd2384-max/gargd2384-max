@@ -1,0 +1,90 @@
+name: Refresh profile streak
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+concurrency: profile-streak
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render contribution calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import os, json, subprocess
+          from datetime import date, datetime, timedelta
+          from zoneinfo import ZoneInfo
+          from pathlib import Path
+
+          today = datetime.now(ZoneInfo('Asia/Kolkata')).date()
+          query = '''query($login:String!, $start:DateTime!, $end:DateTime!) {
+            user(login:$login) {
+              createdAt
+              contributionsCollection(from:$start,to:$end) {
+                contributionCalendar { weeks { contributionDays { date contributionCount } } }
+              }
+            }
+          }'''
+          days = {}
+          end = today
+          while True:
+              start = end - timedelta(days=364)
+              raw = subprocess.check_output([
+                  'gh','api','graphql','-f','query='+query,
+                  '-f','login='+os.environ['GITHUB_REPOSITORY_OWNER'],
+                  '-f',f'start={start}T00:00:00Z','-f',f'end={end}T23:59:59Z'])
+              user = json.loads(raw)['data']['user']
+              for week in user['contributionsCollection']['contributionCalendar']['weeks']:
+                  for entry in week['contributionDays']:
+                      day = date.fromisoformat(entry['date'])
+                      if day <= today:
+                          days[day] = entry['contributionCount']
+              if start <= date.fromisoformat(user['createdAt'][:10]):
+                  break
+              end = start - timedelta(days=1)
+
+          if not days or max(days) < today - timedelta(days=1):
+              raise ValueError('Incomplete contribution calendar')
+          previous = None
+          best = current = 0
+          for day in sorted(d for d in days if days[d]):
+              current = current + 1 if previous and (day-previous).days == 1 else 1
+              best = max(best, current)
+              previous = day
+          if not previous or (today-previous).days > 1:
+              current = 0
+
+          svg = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 180" width="900" height="180">',
+                 '<rect width="900" height="180" rx="16" fill="#080f20"/>',
+                 '<path d="M225 38v104M450 38v104M675 38v104" stroke="#283a59"/>',
+                 '<g text-anchor="middle" font-family="monospace" fill="#c5daff">']
+          for i,(label,value,color) in enumerate([
+              ('TODAY',days.get(today,0),'#55eaff'),
+              ('CURRENT STREAK',current,'#da91ff'),
+              ('BEST STREAK',best,'#da91ff'),
+              ('TOTAL',sum(days.values()),'#55eaff')]):
+              x = 112 + 225*i
+              unit = 'day' if i in (1,2) else 'contribution'
+              if value != 1:
+                  unit += 's'
+              svg.extend([f'<text x="{x}" y="44" font-size="16" letter-spacing="2">{label}</text>',
+                          f'<text x="{x}" y="110" font-size="48" font-weight="bold" fill="{color}">{value}</text>',
+                          f'<text x="{x}" y="143" font-size="16">{unit}</text>'])
+          Path('streak.svg').write_text(chr(10).join(svg+['</g></svg>']))
+          PY
+      - name: Publish only changed stats
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add streak.svg
+          git diff --cached --quiet && exit 0
+          git commit -m 'Refresh contribution streak'
+          git push origin HEAD:main
