@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 180" width="900" height="180">
+<rect width="900" height="180" rx="16" fill="#080f20"/>
+<path d="M225 38v104M450 38v104M675 38v104" stroke="#283a59"/>
+<g text-anchor="middle" font-family="monospace" fill="#c5daff">
+<text x="112" y="44" font-size="16" letter-spacing="2">TODAY</text>
+<text x="112" y="110" font-size="48" font-weight="bold" fill="#55eaff">1</text>
+<text x="112" y="143" font-size="16">contribution</text>
+<text x="337" y="44" font-size="16" letter-spacing="2">CURRENT STREAK</text>
+<text x="337" y="110" font-size="48" font-weight="bold" fill="#da91ff">6</text>
+<text x="337" y="143" font-size="16">days</text>
+<text x="562" y="44" font-size="16" letter-spacing="2">BEST STREAK</text>
+<text x="562" y="110" font-size="48" font-weight="bold" fill="#da91ff">6</text>
+<text x="562" y="143" font-size="16">days</text>
+<text x="787" y="44" font-size="16" letter-spacing="2">TOTAL</text>
+<text x="787" y="110" font-size="48" font-weight="bold" fill="#55eaff">22</text>
+<text x="787" y="143" font-size="16">contributions</text>
+</g></svg>
