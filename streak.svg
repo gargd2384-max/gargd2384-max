@@ -3,15 +3,15 @@
 <path d="M225 38v104M450 38v104M675 38v104" stroke="#283a59"/>
 <g text-anchor="middle" font-family="monospace" fill="#c5daff">
 <text x="112" y="44" font-size="16" letter-spacing="2">TODAY</text>
-<text x="112" y="110" font-size="48" font-weight="bold" fill="#55eaff">0</text>
-<text x="112" y="143" font-size="16">contributions</text>
+<text x="112" y="110" font-size="48" font-weight="bold" fill="#55eaff">1</text>
+<text x="112" y="143" font-size="16">contribution</text>
 <text x="337" y="44" font-size="16" letter-spacing="2">CURRENT STREAK</text>
-<text x="337" y="110" font-size="48" font-weight="bold" fill="#da91ff">7</text>
+<text x="337" y="110" font-size="48" font-weight="bold" fill="#da91ff">8</text>
 <text x="337" y="143" font-size="16">days</text>
 <text x="562" y="44" font-size="16" letter-spacing="2">BEST STREAK</text>
-<text x="562" y="110" font-size="48" font-weight="bold" fill="#da91ff">7</text>
+<text x="562" y="110" font-size="48" font-weight="bold" fill="#da91ff">8</text>
 <text x="562" y="143" font-size="16">days</text>
 <text x="787" y="44" font-size="16" letter-spacing="2">TOTAL</text>
-<text x="787" y="110" font-size="48" font-weight="bold" fill="#55eaff">32</text>
+<text x="787" y="110" font-size="48" font-weight="bold" fill="#55eaff">33</text>
 <text x="787" y="143" font-size="16">contributions</text>
 </g></svg>
